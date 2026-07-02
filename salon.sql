@@ -179,8 +179,6 @@ ALTER TABLE ONLY public.services ALTER COLUMN service_id SET DEFAULT nextval('pu
 -- Data for Name: customers; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.customers VALUES (1, '0772036798', 'Vincie');
-INSERT INTO public.customers VALUES (3, '123-45678', 'Tony');
 
 
 --
@@ -198,14 +196,14 @@ INSERT INTO public.services VALUES (5, 'trim');
 -- Name: appointments_appointment_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 20, true);
+SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 26, true);
 
 
 --
 -- Name: customers_customer_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.customers_customer_id_seq', 19, true);
+SELECT pg_catalog.setval('public.customers_customer_id_seq', 24, true);
 
 
 --
